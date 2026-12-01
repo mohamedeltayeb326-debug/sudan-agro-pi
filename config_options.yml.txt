@@ -1,0 +1,5 @@
+app_name: sudan-agro-pi
+display_name: Sudan Agro Pi
+description: B2B Sudanese agricultural export marketplace powered by Pi Network.
+category: Marketplace
+port: 80
